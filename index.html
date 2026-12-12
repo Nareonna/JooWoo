@@ -3,11 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>JooWoo ✧ for Tavo</title>
+<title>JooWoo ✧</title><link rel="stylesheet" href="release-1.0.0.css?v=1">
 <meta name="description" content="JooWoo — themes, presets, traces and plugins for Tavo. MIDNIGHT LATTE, MOON CAMELLIA, LILAC HOUR, Vesper preset.">
 <meta property="og:title" content="JooWoo ✧ for Tavo">
 <meta property="og:description" content="Themes, presets, traces and plugins for Tavo.">
-<meta property="og:url" content="https://nareonna.github.io/JooWoo/">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:image" content="https://nareonna.github.io/JooWoo/img/og.jpg">
 <link rel="icon" href="img/moon.svg" type="image/svg+xml">
@@ -109,9 +108,9 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
 <section class="sec qs-sec jw-start" id="start" data-panel="home" data-mode="realism">
   <header class="sec-head">
     <h2><span lang="en" class="jw-en">Set up JooWoo in Tavo</span><span lang="ru" class="jw-ru">Настрой JooWoo в Tavo</span></h2>
-    <p><span lang="en" class="jw-en">Choose a theme and download the matching starter kit.</span><span lang="ru" class="jw-ru">Выбери тему и скачай готовый комплект для неё.</span></p>
+    <p><span lang="en" class="jw-en">Choose a Vesper edition, then pick your appearance.</span><span lang="ru" class="jw-ru">Выбери ветку Vesper, а затем оформление.</span></p>
   </header>
-  <div class="jw-start-grid">
+  <div class="dl center"><a class="btn ghost" href="#preset"><span lang="ru" class="jw-ru">Выбрать Ваниль или DR</span><span lang="en" class="jw-en">Choose Vanilla or DR</span></a></div><div class="jw-start-grid">
     <div class="jw-kit">
       <h3><span lang="en" class="jw-en">Choose your theme</span><span lang="ru" class="jw-ru">Выбор темы</span></h3>
       <div class="jw-theme-pick">
@@ -120,7 +119,7 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
         <button class="qs-skin jw-choice" type="button" data-set="lilac"><img src="img/door-lilac.webp" alt="" loading="lazy"><span><strong>LILAC HOUR</strong><small><span lang="en" class="jw-en">Lavender dusk</span><span lang="ru" class="jw-ru">Сиреневые сумерки</span></small></span></button>
       </div>
       <div class="jw-kit-actions">
-        <a class="btn" href="files/joowoo-midnight-all-en.zip" data-fsk="all1|all2|all3" download><span lang="en" class="jw-en">Download the kit</span><span lang="ru" class="jw-ru">Скачать комплект</span></a>
+        <a class="btn" href="files/joowoo-midnight-all-en.zip" data-fsk="all1|all2|all3" download><span lang="en" class="jw-en">Download appearance kit</span><span lang="ru" class="jw-ru">Скачать оформление</span></a>
         <a class="jw-text-link" href="#files"><span lang="en" class="jw-en">Individual files</span><span lang="ru" class="jw-ru">Отдельные файлы</span></a>
       </div>
       <p class="vline jw-kit-contents" data-hsk="all1|all2|all3"></p>
@@ -128,8 +127,8 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
     <div class="jw-install">
       <h3><span lang="en" class="jw-en">Import into Tavo</span><span lang="ru" class="jw-ru">Установка в Tavo</span></h3>
       <ol class="jw-checklist">
-        <li><strong><span lang="en" class="jw-en">Unzip the kit</span><span lang="ru" class="jw-ru">Распакуй комплект</span></strong><p><span lang="en" class="jw-en">It contains the theme, Vesper, the Traces lorebook and two regex sets.</span><span lang="ru" class="jw-ru">Внутри тема, Vesper, лорбук «Следы» и два набора регексов.</span></p></li>
-        <li><strong><span lang="en" class="jw-en">Import and select the files</span><span lang="ru" class="jw-ru">Импортируй файлы и выбери их для чата</span></strong><p><span lang="en" class="jw-en">Add the theme, preset and lorebook in their Tavo sections. Enable Core and the regex set for your chosen theme.</span><span lang="ru" class="jw-ru">Добавь тему, пресет и лорбук в соответствующих разделах Tavo. Подключи «Основу» и набор регексов для выбранной темы.</span></p></li>
+        <li><strong><span lang="en" class="jw-en">Unzip the kit</span><span lang="ru" class="jw-ru">Распакуй комплект</span></strong><p><span lang="en" class="jw-en">Download your preset pair separately. The appearance kit contains the theme, MAIN and its beta trace regex set.</span><span lang="ru" class="jw-ru">Пресет и его «Следы» скачиваются отдельно. В наборе оформления лежат тема, MAIN и бета-регексы её плашек.</span></p></li>
+        <li><strong><span lang="en" class="jw-en">Import and select the files</span><span lang="ru" class="jw-ru">Импортируй файлы и выбери их для чата</span></strong><p><span lang="en" class="jw-en">Add the theme, preset and lorebook in their Tavo sections. Enable MAIN and the regex set for your chosen theme.</span><span lang="ru" class="jw-ru">Добавь тему, пресет и лорбук в соответствующих разделах Tavo. Подключи MAIN и набор регексов для выбранной темы.</span></p></li>
         <li><strong><span lang="en" class="jw-en">Turn on Advanced Rendering</span><span lang="ru" class="jw-ru">Включи Advanced Rendering</span></strong><p><span lang="en" class="jw-en">This chat setting lets Tavo display the styled traces.</span><span lang="ru" class="jw-ru">Эта настройка чата нужна для отображения плашек.</span></p></li>
       </ol>
       <button class="btn ghost" type="button" data-open-setup><span lang="en" class="jw-en">Open Tavo setup guide</span><span lang="ru" class="jw-ru">Открыть настройки Tavo</span></button>
@@ -172,7 +171,7 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
         <div class="theme-dl"><p class="hint" data-i18n="mid.sets">Regex sets: <b>1 + 2</b></p>
         <div class="dl"><a class="btn" href="files/joowoo-midnight-all-en.zip" data-f="all1" download data-i18n="dl.all">Everything in one archive</a><a class="btn ghost" href="files/joowoo-midnight-latte-1.1.0-en.thm" data-f="thm1" download data-i18n="dl.theme">Theme only</a></div><p class="vline" data-has="all1"></p></div>
       </div>
-      <div class="strip-wrap"><div class="strip" tabindex="0"><figure><img data-l="img/card-midnight-1-{L}.webp?v=1" src="img/card-midnight-1-en.webp?v=1" alt="the reply opens"><figcaption data-i18n="f1">the reply opens</figcaption></figure><figure><img data-l="img/card-midnight-2-{L}.webp?v=1" src="img/card-midnight-2-en.webp?v=1" alt="texting"><figcaption data-i18n="f6">texting</figcaption></figure><figure><img data-l="img/card-midnight-3-{L}.webp?v=1" src="img/card-midnight-3-en.webp?v=1" alt="a snapshot & a note" loading="lazy"><figcaption data-i18n="f2">a snapshot & a note</figcaption></figure><figure><img data-l="img/card-midnight-4-{L}.webp?v=1" src="img/card-midnight-4-en.webp?v=1" alt="credits & the lining" loading="lazy"><figcaption data-i18n="f3">credits & the lining</figcaption></figure><figure><img data-l="img/text-midnight-{L}.webp" src="img/text-midnight-en.webp" alt="fonts & markup" loading="lazy"><figcaption data-i18n="f4">fonts & markup</figcaption></figure><figure><img data-l="img/plates-midnight-1-{L}.webp?v=5" src="img/plates-midnight-1-en.webp?v=5" alt="snapshot & note" loading="lazy"><figcaption data-i18n="g1">snapshot & note</figcaption></figure><figure><img data-l="img/plates-midnight-2-{L}.webp?v=5" src="img/plates-midnight-2-en.webp?v=5" alt="ticket & trail" loading="lazy"><figcaption data-i18n="g2">ticket & trail</figcaption></figure><figure><img data-l="img/plates-midnight-3-{L}.webp?v=5" src="img/plates-midnight-3-en.webp?v=5" alt="pockets & unsent" loading="lazy"><figcaption data-i18n="g3">pockets & unsent</figcaption></figure><figure><img data-l="img/plates-midnight-4-{L}.webp?v=5" src="img/plates-midnight-4-en.webp?v=5" alt="rumour & credits" loading="lazy"><figcaption data-i18n="g4">rumour & credits</figcaption></figure><figure><img data-l="img/plates-midnight-5-{L}.webp?v=5" src="img/plates-midnight-5-en.webp?v=5" alt="to-do & receipt" loading="lazy"><figcaption data-i18n="g5">to-do & receipt</figcaption></figure><figure><img data-l="img/plates-midnight-6-{L}.webp?v=5" src="img/plates-midnight-6-en.webp?v=5" alt="story & route" loading="lazy"><figcaption data-i18n="g6">story & route</figcaption></figure><figure><img data-l="img/plates-midnight-7-{L}.webp?v=5" src="img/plates-midnight-7-en.webp?v=5" alt="forecast & lining" loading="lazy"><figcaption data-i18n="g7">forecast & lining</figcaption></figure><figure class="art"><img src="img/midnight-banner.webp" alt="MIDNIGHT LATTE header" loading="lazy"><figcaption data-i18n="f5">the theme’s art</figcaption></figure></div><button class="sbtn prev" aria-label="Back">‹</button><button class="sbtn next" aria-label="Next">›</button></div>
+      <div class="jw-preview-soon"><span lang="ru" class="jw-ru">Новые скриншоты · скоро</span><span lang="en" class="jw-en">New screenshots · soon</span></div>
     </article>
 
     <article class="theme reveal" data-theme="camellia">
@@ -187,7 +186,7 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
         <div class="theme-dl"><p class="hint" data-i18n="cam.sets">Regex sets: <b>1 + 3</b></p>
         <div class="dl"><a class="btn" href="files/joowoo-camellia-all-en.zip" data-f="all2" download data-i18n="dl.all">Everything in one archive</a><a class="btn ghost" href="files/joowoo-moon-camellia-1.1.2-en.thm" data-f="thm2" download data-i18n="dl.theme">Theme only</a></div><p class="vline" data-has="all2"></p></div>
       </div>
-      <div class="strip-wrap"><div class="strip" tabindex="0"><figure><img data-l="img/card-camellia-1-{L}.webp?v=1" src="img/card-camellia-1-en.webp?v=1" alt="the reply opens"><figcaption data-i18n="f1">the reply opens</figcaption></figure><figure><img data-l="img/card-camellia-2-{L}.webp?v=1" src="img/card-camellia-2-en.webp?v=1" alt="texting"><figcaption data-i18n="f6">texting</figcaption></figure><figure><img data-l="img/card-camellia-3-{L}.webp?v=1" src="img/card-camellia-3-en.webp?v=1" alt="a snapshot & a note" loading="lazy"><figcaption data-i18n="f2">a snapshot & a note</figcaption></figure><figure><img data-l="img/card-camellia-4-{L}.webp?v=1" src="img/card-camellia-4-en.webp?v=1" alt="credits & the lining" loading="lazy"><figcaption data-i18n="f3">credits & the lining</figcaption></figure><figure><img data-l="img/text-camellia-{L}.webp" src="img/text-camellia-en.webp" alt="fonts & markup" loading="lazy"><figcaption data-i18n="f4">fonts & markup</figcaption></figure><figure><img data-l="img/plates-camellia-1-{L}.webp?v=5" src="img/plates-camellia-1-en.webp?v=5" alt="snapshot & note" loading="lazy"><figcaption data-i18n="g1">snapshot & note</figcaption></figure><figure><img data-l="img/plates-camellia-2-{L}.webp?v=5" src="img/plates-camellia-2-en.webp?v=5" alt="ticket & trail" loading="lazy"><figcaption data-i18n="g2">ticket & trail</figcaption></figure><figure><img data-l="img/plates-camellia-3-{L}.webp?v=5" src="img/plates-camellia-3-en.webp?v=5" alt="pockets & unsent" loading="lazy"><figcaption data-i18n="g3">pockets & unsent</figcaption></figure><figure><img data-l="img/plates-camellia-4-{L}.webp?v=5" src="img/plates-camellia-4-en.webp?v=5" alt="rumour & credits" loading="lazy"><figcaption data-i18n="g4">rumour & credits</figcaption></figure><figure><img data-l="img/plates-camellia-5-{L}.webp?v=5" src="img/plates-camellia-5-en.webp?v=5" alt="to-do & receipt" loading="lazy"><figcaption data-i18n="g5">to-do & receipt</figcaption></figure><figure><img data-l="img/plates-camellia-6-{L}.webp?v=5" src="img/plates-camellia-6-en.webp?v=5" alt="story & route" loading="lazy"><figcaption data-i18n="g6">story & route</figcaption></figure><figure><img data-l="img/plates-camellia-7-{L}.webp?v=5" src="img/plates-camellia-7-en.webp?v=5" alt="forecast & lining" loading="lazy"><figcaption data-i18n="g7">forecast & lining</figcaption></figure><figure class="art"><img src="img/camellia-bloom.webp" alt="Camellia" loading="lazy"><figcaption data-i18n="f5">the theme’s art</figcaption></figure></div><button class="sbtn prev" aria-label="Back">‹</button><button class="sbtn next" aria-label="Next">›</button></div>
+      <div class="jw-preview-soon"><span lang="ru" class="jw-ru">Новые скриншоты · скоро</span><span lang="en" class="jw-en">New screenshots · soon</span></div>
     </article>
     <article class="theme reveal" data-theme="lilac">
       <div class="theme-head">
@@ -201,15 +200,28 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
         <div class="theme-dl"><p class="hint" data-i18n="lil.sets">Regex sets: <b>1 + 4</b></p>
         <div class="dl"><a class="btn" href="files/joowoo-lilac-all-en.zip" data-f="all3" download data-i18n="dl.all">Everything in one archive</a><a class="btn ghost" href="files/joowoo-lilac-hour-1.0.0-en.thm" data-f="thm3" download data-i18n="dl.theme">Theme only</a></div><p class="vline" data-has="all3"></p></div>
       </div>
-      <div class="strip-wrap"><div class="strip" tabindex="0"><figure><img data-l="img/card-lilac-1-{L}.webp?v=1" src="img/card-lilac-1-en.webp?v=1" alt="the reply opens"><figcaption data-i18n="f1">the reply opens</figcaption></figure><figure><img data-l="img/card-lilac-2-{L}.webp?v=1" src="img/card-lilac-2-en.webp?v=1" alt="texting"><figcaption data-i18n="f6">texting</figcaption></figure><figure><img data-l="img/card-lilac-3-{L}.webp?v=1" src="img/card-lilac-3-en.webp?v=1" alt="a snapshot & a note" loading="lazy"><figcaption data-i18n="f2">a snapshot & a note</figcaption></figure><figure><img data-l="img/card-lilac-4-{L}.webp?v=1" src="img/card-lilac-4-en.webp?v=1" alt="credits & the lining" loading="lazy"><figcaption data-i18n="f3">credits & the lining</figcaption></figure><figure><img data-l="img/plates-lilac-1-{L}.webp?v=5" src="img/plates-lilac-1-en.webp?v=5" alt="snapshot & note" loading="lazy"><figcaption data-i18n="g1">snapshot & note</figcaption></figure><figure><img data-l="img/plates-lilac-2-{L}.webp?v=5" src="img/plates-lilac-2-en.webp?v=5" alt="ticket & trail" loading="lazy"><figcaption data-i18n="g2">ticket & trail</figcaption></figure><figure><img data-l="img/plates-lilac-3-{L}.webp?v=5" src="img/plates-lilac-3-en.webp?v=5" alt="pockets & unsent" loading="lazy"><figcaption data-i18n="g3">pockets & unsent</figcaption></figure><figure><img data-l="img/plates-lilac-4-{L}.webp?v=5" src="img/plates-lilac-4-en.webp?v=5" alt="rumour & credits" loading="lazy"><figcaption data-i18n="g4">rumour & credits</figcaption></figure><figure><img data-l="img/plates-lilac-5-{L}.webp?v=5" src="img/plates-lilac-5-en.webp?v=5" alt="to-do & receipt" loading="lazy"><figcaption data-i18n="g5">to-do & receipt</figcaption></figure><figure><img data-l="img/plates-lilac-6-{L}.webp?v=5" src="img/plates-lilac-6-en.webp?v=5" alt="story & route" loading="lazy"><figcaption data-i18n="g6">story & route</figcaption></figure><figure><img data-l="img/plates-lilac-7-{L}.webp?v=5" src="img/plates-lilac-7-en.webp?v=5" alt="forecast & lining" loading="lazy"><figcaption data-i18n="g7">forecast & lining</figcaption></figure><figure class="art"><img src="img/lilac-moth.webp" alt="" loading="lazy"><figcaption data-i18n="f5">the theme’s art</figcaption></figure><figure class="art"><img src="img/lilac-cover.webp" alt="Lilac hour" loading="lazy"><figcaption data-i18n="f5">the theme’s art</figcaption></figure></div><button class="sbtn prev" aria-label="Back">‹</button><button class="sbtn next" aria-label="Next">›</button></div>
+      <div class="jw-preview-soon"><span lang="ru" class="jw-ru">Новые скриншоты · скоро</span><span lang="en" class="jw-en">New screenshots · soon</span></div>
     </article>
   </div>
 </section>
 
 <!-- ═══ PRESET ═══ -->
 <section class="sec" id="preset" data-panel="preset" data-mode="realism">
-  <header class="sec-head"><p class="kicker" data-i18n="pre.kicker">ii · preset</p><h2>Vesper 2.0.0</h2><p data-i18n="pre.lead">A preset where the character has a life of his own. He thinks before he answers, never writes for you, remembers what happened and reacts like a person — not like an assistant.</p></header>
+  <header class="sec-head"><p class="kicker" data-i18n="pre.kicker">ii · preset</p><h2>JW‑VESPER 1.0.0</h2><p data-i18n="pre.lead">A preset where the character has a life of his own. He thinks before he answers, never writes for you, remembers what happened and reacts like a person — not like an assistant.</p></header>
   <div class="preset reveal">
+    <section class="jw-branch" aria-label="JW‑VESPER">
+      <p class="kicker">JW‑VESPER · 1.0.0</p>
+      <h3><span lang="ru" class="jw-ru">Выбери свою ветку</span><span lang="en" class="jw-en">Choose your edition</span></h3>
+      <div class="jw-branch-choices" role="group" aria-label="JW‑VESPER">
+        <button type="button" class="jw-branch-choice" data-branch="vanilla" aria-pressed="false"><span aria-hidden="true">☾</span><strong><span lang="ru" class="jw-ru">Ваниль</span><span lang="en" class="jw-en">Vanilla</span></strong><small><span lang="ru" class="jw-ru">Голос по карточке. Прямой отказ останавливает напор.</span><span lang="en" class="jw-en">Card-led voices. A clear refusal stops the advance.</span></small></button>
+        <button type="button" class="jw-branch-choice" data-branch="dr" aria-pressed="false"><span aria-hidden="true">❦</span><strong>DR</strong><small><span lang="ru" class="jw-ru">Тёмная романтика, сложные мотивы и напряжение по карточке.</span><span lang="en" class="jw-en">Dark romance, complex motives and tension grounded in the card.</span></small></button>
+      </div>
+      <p class="jw-branch-note"><span lang="ru" class="jw-ru">Выбери одну ветку. В архиве пресет и его «Следы».</span><span lang="en" class="jw-en">Choose one edition. The archive contains its preset and matching Traces.</span></p>
+      <div class="dl center" aria-live="polite">
+        <a class="btn" href="files/jw-vesper-vanilla-1.0.0.zip" data-branch-download="vanilla" download hidden><span lang="ru" class="jw-ru">Скачать Ваниль + «Следы»</span><span lang="en" class="jw-en">Download Vanilla + Traces</span></a>
+        <a class="btn" href="files/jw-vesper-dr-1.0.0.zip" data-branch-download="dr" download hidden><span lang="ru" class="jw-ru">Скачать DR + «Следы»</span><span lang="en" class="jw-en">Download DR + Traces</span></a>
+      </div>
+    </section>
     <div class="pillars">
       <div><span>☾</span><h4 data-i18n="p1.t">Thinks first</h4><p data-i18n="p1.d">A hidden plan before every reply: what is between you right now, what he wants, how the scene shifts by the last line.</p></div>
       <div><span>◐</span><h4 data-i18n="p2.t">His own life</h4><p data-i18n="p2.d">Work, people, plans, problems. He doesn't wait for you between messages, and with a stranger he never pushes into your day.</p></div>
@@ -217,17 +229,17 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
       <div><span>✧</span><h4 data-i18n="p4.t">No clichés</h4><p data-i18n="p4.d">A long list of stock phrases, gestures and endings the model avoids — plus a highlighter that marks them in chat.</p></div>
       <div><span>⌖</span><h4 data-i18n="p5.t">Memory of the scene</h4><p data-i18n="p5.d">Hidden trackers keep place, time, clothes, money, injuries and promises — nothing teleports or gets forgotten.</p></div>
       <div><span>❦</span><h4 data-i18n="p6.t">Your voice is yours</h4><p data-i18n="p6.d">He never speaks or thinks for you. Your *thoughts* in asterisks stay unheard by him.</p></div>
-      <div><span>♡</span><h4 data-i18n="p7.t">Adult scenes</h4><p data-i18n="p7.d">One intimacy core: if he wants to touch you, he does — one step per reply, and you decide. Detailed rules switch on by themselves. All participants are adults.</p></div>
+      <div><span>♡</span><h4><span lang="ru" class="jw-ru">Две ветки</span><span lang="en" class="jw-en">Two editions</span></h4><p><span lang="ru" class="jw-ru">Ваниль и DR используют разные правила сцены и отдельные лорбуки. Начни с выбора ветки выше.</span><span lang="en" class="jw-en">Vanilla and DR use distinct scene rules and matching lorebooks. Choose one edition above.</span></p></div>
       <div><span>⚙</span><h4 data-i18n="p8.t">Toggles</h4><p data-i18n="p8.d">Reply length, pace, speech register, swearing, cruel world, game over, first person — switch on only what you need.</p></div>
     </div>
     <p class="hint center model" data-i18n="pre.model">Made for <b>Gemini 4 Argon</b>. Other models will run it, but the thinking, pacing and anti-cliché are tuned for Argon.</p>
-    <p class="hint center" data-i18n="pre.lang">One preset, two languages. Characters speak the language of their world — in Paris it’s “I told you in French”. Files follow the site language: switch to RU at the top for the Russian version.</p>
-    <a class="pair" href="https://hub.tavoai.dev/plugins/package/com.joowoo.shepot" target="_blank" rel="noopener">
+    <p class="hint center"><span lang="ru" class="jw-ru">В обеих ветках герой говорит по карточке, а мир продолжает жить между сценами.</span><span lang="en" class="jw-en">Both editions keep card-led voices and a world that moves between scenes.</span></p>
+    <a class="pair" href="files/jw-shepot-3.0.0.tpg" download>
       <span class="pair-ic"><img src="img/plugin-shepot.webp?v=3" alt=""><i>♡</i></span>
       <span class="pair-t"><small data-i18n="pair.k">best together</small><b><span data-i18n="pair.t">Vesper + Whisper</span></b><span data-i18n="pair.d">Whisper keeps the memory and the plot between scenes — with it the preset opens up completely: threads aren’t lost, promises come back, the story moves on its own.</span></span>
-      <span class="pair-go"><span data-i18n="pair.btn">Get Whisper</span> <em>TavoHub ↗</em></span>
+      <span class="pair-go"><span data-i18n="pair.btn">Get Whisper</span> <em>3.0.0</em></span>
     </a>
-    <div class="dl center"><a class="btn" href="files/joowoo-preset-vesper-2.0.0.json" data-f="preset" download data-i18n="dl.preset">Download the preset</a><a class="btn ghost" href="#updates" data-i18n="pre.log">What's new</a></div><p class="vline center"><span class="ver" data-v="preset"></span></p>
+
   </div>
 </section>
 
@@ -235,21 +247,13 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
 <!-- ═══ PLATES ═══ -->
 <section class="sec" id="plates" data-panel="plates" data-mode="realism">
   <header class="sec-head"><p class="kicker" data-i18n="pl.kicker">iv · traces</p><h2 data-i18n="pl.title">Traces of the evening</h2><p data-i18n="pl.lead">Not phone apps — small things from the scene: a snapshot that develops when you tap it, a note on a napkin, a ticket stub, the trail of his scent, his pockets turned out, a message he typed and deleted, a rumour from the city, end credits for the day, his to-do list, a receipt, a story post, a weather forecast for the two of you, his route through the day and the lining under his mask. The model writes a few lines, a regex draws the card.</p></header>
-  <div class="gallery reveal">
-    <figure><img data-l="img/plates-{S}-1-{L}.webp?v=5" src="img/plates-midnight-1-en.webp?v=5" alt="" loading="lazy"><figcaption data-i18n="g1">snapshot & note</figcaption></figure>
-    <figure><img data-l="img/plates-{S}-2-{L}.webp?v=5" src="img/plates-midnight-2-en.webp?v=5" alt="" loading="lazy"><figcaption data-i18n="g2">ticket & trail</figcaption></figure>
-    <figure><img data-l="img/plates-{S}-3-{L}.webp?v=5" src="img/plates-midnight-3-en.webp?v=5" alt="" loading="lazy"><figcaption data-i18n="g3">pockets & unsent</figcaption></figure>
-    <figure><img data-l="img/plates-{S}-4-{L}.webp?v=5" src="img/plates-midnight-4-en.webp?v=5" alt="" loading="lazy"><figcaption data-i18n="g4">rumour & credits</figcaption></figure>
-    <figure><img data-l="img/plates-{S}-5-{L}.webp?v=5" src="img/plates-midnight-5-en.webp?v=5" alt="" loading="lazy"><figcaption data-i18n="g5">to-do & receipt</figcaption></figure>
-    <figure><img data-l="img/plates-{S}-6-{L}.webp?v=5" src="img/plates-midnight-6-en.webp?v=5" alt="" loading="lazy"><figcaption data-i18n="g6">story & route</figcaption></figure>
-    <figure><img data-l="img/plates-{S}-7-{L}.webp?v=5" src="img/plates-midnight-7-en.webp?v=5" alt="" loading="lazy"><figcaption data-i18n="g7">forecast & lining</figcaption></figure>
-  </div>
+  <div class="jw-preview-soon"><span lang="ru" class="jw-ru">Скриншоты новых плашек · скоро</span><span lang="en" class="jw-en">New trace screenshots · soon</span></div>
   <div class="sets reveal">
-    <div class="set"><b>1</b><h4 data-i18n="s1.t">Core</h4><p data-i18n="s1.d">Trackers, markers, cleanup of model leaks, format guard, cliché highlighter, dialogue marks and the MOON CAMELLIA text. Works with every theme — MIDNIGHT’s set 2 takes over the text by itself. Always on.</p><span class="ver" data-v="set1"></span><a href="files/joowoo-1-osnova-2.0.0.zip" data-f="set1" download data-i18n="dl.short">download</a></div>
+    <div class="set"><b>1</b><h4 >MAIN</h4><p data-i18n="s1.d">Trackers, markers, cleanup of model leaks, format guard, cliché highlighter, dialogue marks and the MOON CAMELLIA text. Works with every theme — MIDNIGHT’s set 2 takes over the text by itself. Always on.</p><span class="ver" data-v="set1"></span><a href="files/joowoo-1-osnova-2.0.0.zip" data-f="set1" download data-i18n="dl.short">download</a></div>
     <div class="set"><b>2</b><h4 data-i18n="s2.t">MIDNIGHT</h4><p data-i18n="s2.d">The moon-diary header, 14 traces, phone messages and the diary blocks for MIDNIGHT LATTE.</p><span class="ver" data-v="set2"></span><a href="files/joowoo-2-midnight-2.0.0.zip" data-f="set2" download data-i18n="dl.short">download</a></div>
     <div class="set"><b>3</b><h4 data-i18n="s3.t">CAMELLIA</h4><p data-i18n="s3.d">The same header, traces and messages for MOON CAMELLIA: silver, dusty rose and night water. Use one of 2, 3 or 4.</p><span class="ver" data-v="set3"></span><a href="files/joowoo-3-camellia-2.0.0.zip" data-f="set3" download data-i18n="dl.short">download</a></div>
     <div class="set"><b>4</b><h4 data-i18n="s4.t">LILAC</h4><p data-i18n="s4.d">The same header, traces and messages for LILAC HOUR: dusty lavender, peach and dimmed paper. Also sets the text of the theme. Use one of 2, 3 or 4.</p><span class="ver" data-v="set4"></span><a href="files/joowoo-4-lilac-2.0.0.zip" data-f="set4" download data-i18n="dl.short">download</a></div>
-    <div class="set wide"><b>♡</b><h4 data-i18n="s5.t">Traces lorebook</h4><p data-i18n="s5.d">Teaches the model when and how to leave each of the 14 traces, plus the detailed intimacy rules that switch on by themselves. Turn on the traces you like.</p><span class="ver" data-v="lore"></span><a href="files/joowoo-sledy-2.0.0.json" data-f="lore" download data-i18n="dl.short">download</a></div>
+    <div class="set wide"><b>♡</b><h4><span lang="ru" class="jw-ru">Лорбуки «Следы»</span><span lang="en" class="jw-en">Traces lorebooks</span></h4><p><span lang="ru" class="jw-ru">Для каждой ветки свой лорбук в архиве пресета.</span><span lang="en" class="jw-en">Each edition has its own lorebook in the preset archive.</span></p><a href="#preset"><span lang="ru" class="jw-ru">Выбрать ветку</span><span lang="en" class="jw-en">Choose an edition</span></a></div>
   </div>
 </section>
 
@@ -257,7 +261,7 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
 <section class="sec" id="plugins" data-panel="plugins">
   <header class="sec-head"><p class="kicker" data-i18n="pg.kicker">v · plugins</p><h2 data-i18n="pg.title">Tools for the chat</h2><p data-i18n="pg.lead">Plugins are installed in Tavo separately. Stained Glass, Whisper, Shelves and Feather download right here; Whisper is also on TavoHub. Update news and spoilers are in Telegram; every file lives here, on the site.</p></header>
   <div class="plugins reveal">
-    <article><span class="pi"><img src="img/plugin-vitrazh.webp?v=2" alt="" loading="lazy"></span><h4 data-i18n="pg1.t">Stained Glass</h4><p data-i18n="pg1.d">Illustrate scenes from your Tavo chat with NovelAI, GPT Image, Nano Banana, Tensor, Naistera, Tavo, or a compatible API such as <a class="plugin-link" href="https://elysiumai.net/register?ref=lvrM" target="_blank" rel="noopener noreferrer sponsored">ElysiumAI</a> (referral link). Save character appearances and reference photos, reuse style presets, and browse finished images in the chat gallery.</p><a class="pdl" href="files/joowoo-vitrazh-3.1.2.tpg" data-f="vitrazh" download="JW-VITRAZH 3.1.2.tpg"><span data-i18n="pdl">Download</span> <b>3.1.2</b> <small>.tpg · RU / EN</small></a><div><a class="pdl jw-en" lang="en" href="files/joowoo-vitrazh-guide-en.pdf" target="_blank" rel="noopener noreferrer">Open guide <small>PDF · EN ↗</small></a><a class="pdl jw-ru" lang="ru" href="files/joowoo-vitrazh-guide-ru.pdf" target="_blank" rel="noopener noreferrer">Открыть гайд <small>PDF · RU ↗</small></a></div><div><a class="pdl" href="https://hub.tavoai.dev/plugins/package/com.joowoo.vitrazh" target="_blank" rel="noopener noreferrer">TavoHub <small>↗</small></a></div><span class="ver pv" data-v="vitrazh"></span><p class="pnote" data-i18n="pg1.note">English by default on new installations. Switch to Russian in the plugin settings.</p><p class="pnote"><a class="plugin-link" href="https://t.me/joowoowa" target="_blank" rel="noopener noreferrer">Telegram · @joowoowa</a></p></article>
+    <article><span class="pi"><img src="img/plugin-vitrazh.webp?v=2" alt="" loading="lazy"></span><h4 data-i18n="pg1.t">Stained Glass</h4><p data-i18n="pg1.d">Illustrate scenes from your Tavo chat with NovelAI, GPT Image, Nano Banana, Tensor, Naistera, Tavo, or a compatible API such as <a class="plugin-link" href="https://elysiumai.net/register?ref=lvrM" target="_blank" rel="noopener noreferrer sponsored">ElysiumAI</a> (referral link). Save character appearances and reference photos, reuse style presets, and browse finished images in the chat gallery.</p><a class="pdl" href="files/joowoo-vitrazh-3.1.2.tpg" data-f="vitrazh" download="JW-VITRAZH 3.1.2.tpg"><span data-i18n="pdl">Download</span> <b>3.1.2</b> <small>.tpg · RU / EN</small></a><div><a class="pdl jw-en" lang="en" href="files/vitrazh-guide.html" target="_blank" rel="noopener noreferrer">Open guide <small>HTML · EN ↗</small></a><a class="pdl jw-ru" lang="ru" href="files/vitrazh-guide.html" target="_blank" rel="noopener noreferrer">Открыть гайд <small>HTML · RU ↗</small></a></div><div><a class="pdl" href="https://hub.tavoai.dev/plugins/package/com.joowoo.vitrazh" target="_blank" rel="noopener noreferrer">TavoHub <small>↗</small></a></div><span class="ver pv" data-v="vitrazh"></span><p class="pnote" data-i18n="pg1.note">English by default on new installations. Switch to Russian in the plugin settings.</p><p class="pnote"><a class="plugin-link" href="https://t.me/joowoowa" target="_blank" rel="noopener noreferrer">Telegram · @joowoowa</a></p></article>
     <article class="best"><span class="badge" data-i18n="pg2.b">best with Vesper</span><span class="pi"><img src="img/plugin-shepot.webp?v=3" alt="" loading="lazy"></span><h4 data-i18n="pg2.t">Whisper</h4><p data-i18n="pg2.d">Threads of the story, whispers and dreams, a mirror for every reply, his own memory and a box of keepsakes.</p><a class="pdl" href="files/joowoo-shepot-2.0.0.tpg" data-f="shepot" download><span data-i18n="pdl">Download</span> <b>2.0.0</b> <small>.tpg · RU / EN</small></a><span class="ver pv" data-v="shepot"></span><a class="pdl alt" href="https://hub.tavoai.dev/plugins/package/com.joowoo.shepot" target="_blank" rel="noopener"><span data-i18n="pg2.get">or from</span> <b>TavoHub</b> <small>↗</small></a><p class="pnote" data-i18n="pg2.note">threads, dreams and memory · two looks inside: ☕ / ✿</p></article>
     <article><span class="pi"><img src="img/plugin-polki.webp?v=2" alt="" loading="lazy"></span><h4 data-i18n="pg4.t">Shelves</h4><p data-i18n="pg4.d">Bots and personas on your own shelves, like categories on Janitor: «Half-humans», «Historical»… Series line up in order — part 1, part 2. Put a persona on or add a bot to the chat in one tap.</p><a class="pdl" href="files/joowoo-polki-0.1.2.tpg" data-f="polki" download><span data-i18n="pdl">Download</span> <b>0.1.2</b> <small>.tpg · RU / EN</small></a><span class="ver pv" data-v="polki"></span><p class="pnote" data-i18n="pg4.note">«✦ shelves» button in chat or input menu «+» · two looks inside: ☕ / ✿</p></article>
     <article><span class="pi"><img src="img/plugin-perishko.webp?v=2" alt="" loading="lazy"></span><h4 data-i18n="pg3.t">Feather</h4><p data-i18n="pg3.d">A lighter chat for long stories: clears played-out widgets from old replies so the phone stays cool and tokens go to the story. Only what Whisper has already remembered; traces, trackers and pictures stay.</p><a class="pdl" href="files/joowoo-peryshko-1.0.0.tpg" data-f="peryshko" download><span data-i18n="pdl">Download</span> <b>1.0.0</b> <small>.tpg · RU / EN</small></a><span class="ver pv" data-v="peryshko"></span></article>
@@ -297,7 +301,7 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
 <!-- ═══ UPDATES ═══ -->
 <section class="sec" id="files" data-panel="files">
   <header class="sec-head"><p class="kicker" data-i18n="fl.kicker">vii · files</p><h2 data-i18n="fl.title">Every file, every version</h2><p data-i18n="fl.lead">Everything in one place: what each file is, its version and when it was last updated. Files marked «new» changed in the latest update — re-import only those.</p></header>
-  <div class="vers reveal" id="vers"></div>
+  <div class="dl center"><a class="btn" href="#preset"><span lang="ru" class="jw-ru">Скачать пресет с его «Следами»</span><span lang="en" class="jw-en">Download a preset with matching Traces</span></a></div><div class="vers reveal" id="vers"></div>
   <div class="basket" id="basket">
     <button class="basket-btn" type="button" aria-expanded="false" aria-controls="basket-in">
       <span class="basket-ic" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M13 15c0-5 3-8 7-8s7 3 7 8"/><path d="M5 15h30l-3.5 17a3 3 0 0 1-3 2.4H11.5a3 3 0 0 1-3-2.4z"/><path d="M14 20l1 9M20 20v9M26 20l-1 9" opacity=".7"/></svg></span>
@@ -313,7 +317,7 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
   <ol class="timeline reveal">
     <li><time>26.11.2026</time><h4 data-i18n="n19.t">Stained Glass 3.0.0 · Languages and guides</h4><ul><li data-i18n="n19.1">English is the default on new installations. Switch to Russian in the plugin’s Language settings.</li><li data-i18n="n19.2">The guide is now available in English and Russian.</li></ul></li>
     <li><time>26.11.2026</time><h4 data-i18n="n18.t">Stained Glass 3.0.0</h4><ul>
-      <li data-i18n="n18.1"><b>Guide at hand.</b> Open the Russian PDF from the plugin card or from Stained Glass itself.</li>
+      <li data-i18n="n18.1"><b>Guide at hand.</b> Open the Russian HTML from the plugin card or from Stained Glass itself.</li>
       <li data-i18n="n18.2"><b>Custom image API.</b> The connection settings support ElysiumAI and OpenAI-compatible services. ElysiumAI aspect ratios can be described in the prompt.</li>
     </ul></li>
     <li><time>19.11.2026</time><h4 data-i18n="n17.t">JooWoo 2.0</h4><p class="upd-files" data-i18n="n17.f">Updated: Vesper 2.0.0 · «Traces» 2.0.0 · Core 2.0.0 · MIDNIGHT · CAMELLIA · LILAC 2.0.0 · Stained Glass 2.0.0 · Whisper 2.0.0 · Feather 1.0.0</p><ul>
@@ -532,8 +536,8 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
   </div>
 </dialog>
 <div class="lightbox" id="lightbox" hidden><img alt=""><button aria-label="Close">×</button></div>
-<script src="files.js?v=12"></script>
-<script src="i18n.js?v=80"></script>
+<script src="files.js?v=20261212"></script>
+<script src="i18n.js?v=20261212"></script>
 <script src="app.js?v=79"></script>
 <script>
 (function () {
@@ -550,5 +554,6 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
   });
 }());
 </script>
+<script src="release-1.0.0.js?v=1"></script>
 </body>
 </html>
