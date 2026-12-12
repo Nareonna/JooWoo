@@ -217,10 +217,26 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
         <button type="button" class="jw-branch-choice" data-branch="vanilla" aria-pressed="false"><span aria-hidden="true">☾</span><strong><span lang="ru" class="jw-ru">Ваниль</span><span lang="en" class="jw-en">Vanilla</span></strong><small><span lang="ru" class="jw-ru">Характер и голос по карточке. Прямой отказ останавливает напор.</span><span lang="en" class="jw-en">The card sets the character and their voice. A clear refusal stops the advance.</span></small></button>
         <button type="button" class="jw-branch-choice" data-branch="dr" aria-pressed="false"><span aria-hidden="true">❦</span><strong>DR</strong><small><span lang="ru" class="jw-ru">Больше свободы действовать по своим мотивам. Жестокость и токсичность не обязательны: всё зависит от карточки и сцены.</span><span lang="en" class="jw-en">More freedom to act on their own motives. Cruelty and toxicity aren't required: it depends on the card and the scene.</span></small></button>
       </div>
-      <p class="jw-branch-note"><span lang="ru" class="jw-ru">Выбери одну ветку. В архиве пресет и его «Следы».</span><span lang="en" class="jw-en">Choose one edition. The archive contains its preset and matching Traces.</span></p>
-      <div class="dl center" aria-live="polite">
-        <a class="btn" href="files/jw-vesper-vanilla-1.0.0.zip" data-branch-download="vanilla" download="JW-REALISM_Vanilla_1.0.0.zip" hidden><span lang="ru" class="jw-ru">Скачать Ваниль + «Следы»</span><span lang="en" class="jw-en">Download Vanilla + Traces</span></a>
-        <a class="btn" href="files/jw-vesper-dr-1.0.0.zip" data-branch-download="dr" download="JW-REALISM_DR_1.0.0.zip" hidden><span lang="ru" class="jw-ru">Скачать DR + «Следы»</span><span lang="en" class="jw-en">Download DR + Traces</span></a>
+      <p class="jw-branch-note"><span lang="ru" class="jw-ru">Выбери одну ветку. Пресет и его «Следы» можно скачать двумя файлами или одним архивом.</span><span lang="en" class="jw-en">Choose one edition. Download its preset and matching Traces as two files or a single ZIP.</span></p>
+      <div aria-live="polite">
+        <div class="jw-branch-files" data-branch-download="vanilla" hidden>
+          <div class="dl center">
+            <a class="btn" href="files/jw-realism-vanilla-preset.json" download="JW-REALISM_Vanilla_1.0.0.json" data-pair-url="files/jw-realism-vanilla-traces.json" data-pair-name="JW-REALISM_Vanilla_Traces.json"><span lang="ru" class="jw-ru">Скачать оба без ZIP</span><span lang="en" class="jw-en">Download both without ZIP</span></a>
+            <a class="btn ghost" href="files/jw-vesper-vanilla-1.0.0.zip" download="JW-REALISM_Vanilla_1.0.0.zip"><span lang="ru" class="jw-ru">Скачать ZIP</span><span lang="en" class="jw-en">Download ZIP</span></a>
+          </div>
+          <p class="jw-branch-note"><span lang="ru" class="jw-ru">Если скачался только один файл, возьми второй по ссылке:</span><span lang="en" class="jw-en">If only one file downloads, use the other link:</span>
+          <a href="files/jw-realism-vanilla-preset.json" download="JW-REALISM_Vanilla_1.0.0.json"><span lang="ru" class="jw-ru">Пресет</span><span lang="en" class="jw-en">Preset</span></a> ·
+          <a href="files/jw-realism-vanilla-traces.json" download="JW-REALISM_Vanilla_Traces.json"><span lang="ru" class="jw-ru">«Следы»</span><span lang="en" class="jw-en">Traces</span></a></p>
+        </div>
+        <div class="jw-branch-files" data-branch-download="dr" hidden>
+          <div class="dl center">
+            <a class="btn" href="files/jw-realism-dr-preset.json" download="JW-REALISM_DR_1.0.0.json" data-pair-url="files/jw-realism-dr-traces.json" data-pair-name="JW-REALISM_DR_Traces.json"><span lang="ru" class="jw-ru">Скачать оба без ZIP</span><span lang="en" class="jw-en">Download both without ZIP</span></a>
+            <a class="btn ghost" href="files/jw-vesper-dr-1.0.0.zip" download="JW-REALISM_DR_1.0.0.zip"><span lang="ru" class="jw-ru">Скачать ZIP</span><span lang="en" class="jw-en">Download ZIP</span></a>
+          </div>
+          <p class="jw-branch-note"><span lang="ru" class="jw-ru">Если скачался только один файл, возьми второй по ссылке:</span><span lang="en" class="jw-en">If only one file downloads, use the other link:</span>
+          <a href="files/jw-realism-dr-preset.json" download="JW-REALISM_DR_1.0.0.json"><span lang="ru" class="jw-ru">Пресет</span><span lang="en" class="jw-en">Preset</span></a> ·
+          <a href="files/jw-realism-dr-traces.json" download="JW-REALISM_DR_Traces.json"><span lang="ru" class="jw-ru">«Следы»</span><span lang="en" class="jw-en">Traces</span></a></p>
+        </div>
       </div>
     </section>
     <div class="pillars">
@@ -540,7 +556,7 @@ html:not([lang|="ru"]) .jw-ru, html[lang|="ru"] .jw-en { display: none; }
 <div class="lightbox" id="lightbox" hidden><img alt=""><button aria-label="Close">×</button></div>
 <script src="files.js?v=20261212d"></script>
 <script src="i18n.js?v=20261212d"></script>
-<script src="app.js?v=79"></script>
+<script src="app.js?v=80"></script>
 <script>
 (function () {
   var choices = document.querySelectorAll('.jw-choice');
